@@ -1,0 +1,145 @@
+{
+ "narr": "en-US-BrianMultilingualNeural",
+ "hobb": "en-US-ChristopherNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "voice_opts": {
+  "hobb": {
+   "rate": "-4%",
+   "pitch": "-10Hz"
+  }
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "voice": "narr",
+   "text": "In this town, at midnight, the whole town lifts off the ground."
+  },
+  {
+   "id": "s02",
+   "voice": "narr",
+   "text": "Houses, streets, the bakery, the clock tower. Everything."
+  },
+  {
+   "id": "s03",
+   "voice": "narr",
+   "text": "One hour in the sky, and then it comes back down."
+  },
+  {
+   "id": "s04",
+   "voice": "narr",
+   "text": "There's only one rule. Be inside before the clock strikes twelve."
+  },
+  {
+   "id": "s05",
+   "voice": "narr",
+   "text": "Mr. Hobb next door left his bike outside once. It's still up there somewhere."
+  },
+  {
+   "id": "s06",
+   "voice": "narr",
+   "text": "The baker opens his windows, so the bread cools in the clouds."
+  },
+  {
+   "id": "s07",
+   "voice": "narr",
+   "text": "And every kid in town presses their face to the glass to watch the ground fall away."
+  },
+  {
+   "id": "s08",
+   "voice": "narr",
+   "text": "Last Tuesday, at eleven fifty-eight, I did my head count. Mom. Dad. My little brother, Pip."
+  },
+  {
+   "id": "s09",
+   "voice": "narr",
+   "text": "Pip's bed was empty. His window was open."
+  },
+  {
+   "id": "s10",
+   "voice": "narr",
+   "text": "He was outside, in the street, chasing our dog, Biscuit."
+  },
+  {
+   "id": "s11",
+   "voice": "narr",
+   "text": "I ran. And the clock started to strike."
+  },
+  {
+   "id": "s12",
+   "voice": "narr",
+   "text": "One. Two. The street cracked open behind me."
+  },
+  {
+   "id": "s13",
+   "voice": "narr",
+   "text": "Five. Six. I grabbed Pip's hand. Biscuit jumped into his arms."
+  },
+  {
+   "id": "s14",
+   "voice": "narr",
+   "text": "Twelve. The town tore loose from the ground, and we were hanging off the edge, over the clouds."
+  },
+  {
+   "id": "s15",
+   "voice": "narr",
+   "text": "My fingers were slipping. Pip was crying."
+  },
+  {
+   "id": "s16",
+   "voice": "narr",
+   "text": "Then a hand grabbed my wrist."
+  },
+  {
+   "id": "s17",
+   "voice": "hobb",
+   "text": "Hold on, kid. I'm not losing anything else to the sky."
+  },
+  {
+   "id": "s18",
+   "voice": "narr",
+   "text": "He pulled us up, all three of us, and we rode out the night on his porch."
+  },
+  {
+   "id": "s19",
+   "voice": "narr",
+   "text": "At one o'clock, the town came back down. Soft as a feather."
+  },
+  {
+   "id": "s20",
+   "voice": "narr",
+   "text": "Pip is grounded for a month. Biscuit is not."
+  },
+  {
+   "id": "s21",
+   "voice": "narr",
+   "text": "And the next morning, something landed in Mr. Hobb's front yard."
+  },
+  {
+   "id": "s22",
+   "voice": "narr",
+   "text": "His bike."
+  }
+ ],
+ "gaps": {
+  "s01": 0.4,
+  "s03": 0.45,
+  "s04": 0.7,
+  "s05": 0.45,
+  "s07": 0.75,
+  "s08": 0.45,
+  "s09": 0.45,
+  "s10": 0.6,
+  "s11": 0.4,
+  "s13": 0.35,
+  "s14": 0.8,
+  "s15": 0.6,
+  "s16": 0.45,
+  "s17": 0.5,
+  "s18": 0.6,
+  "s19": 0.7,
+  "s20": 0.8,
+  "s21": 1.0,
+  "s22": 1.2
+ }
+}

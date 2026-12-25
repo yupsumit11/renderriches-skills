@@ -1,0 +1,105 @@
+{
+ "narr": "en-US-ChristopherNeural",
+ "rate": "-4%",
+ "pitch": "-3Hz",
+ "lead": 1.15,
+ "gaps": {
+  "f01": 0.87,
+  "f02": 1.06,
+  "f03": 0.99,
+  "f04": 0.65,
+  "f05": 1.08,
+  "f06": 1.25,
+  "f07": 1.38,
+  "f08": 0.75,
+  "f09": 0.94,
+  "f10": 1.08,
+  "f11": 1.19,
+  "f12": 1.18,
+  "f13": 0.74,
+  "f14": 1.37,
+  "f15": 1.25
+ },
+ "lines": [
+  {
+   "id": "f01",
+   "voice": "narr",
+   "text": "Paris. Monday, the twenty-first of August, 1911."
+  },
+  {
+   "id": "f02",
+   "voice": "narr",
+   "text": "The Louvre is closed for the day."
+  },
+  {
+   "id": "f03",
+   "voice": "narr",
+   "text": "In the Salon Carré, a small painting on wood hangs from four iron pegs."
+  },
+  {
+   "id": "f04",
+   "voice": "narr",
+   "text": "A man in a white worker's smock steps into the room. Vincenzo Peruggia."
+  },
+  {
+   "id": "f05",
+   "voice": "narr",
+   "text": "He knows this painting's glass case well. He helped build it."
+  },
+  {
+   "id": "f06",
+   "voice": "narr",
+   "text": "He lifts it off the wall, takes it down a back stairwell, strips off the frame and the glass, and walks out with the Mona Lisa."
+  },
+  {
+   "id": "f07",
+   "voice": "narr",
+   "text": "How he got in is still disputed. In his own account, he walked in that morning. Other accounts say he hid in a storeroom overnight."
+  },
+  {
+   "id": "f08",
+   "voice": "narr",
+   "text": "Nobody notices it's gone until the next day."
+  },
+  {
+   "id": "f09",
+   "voice": "narr",
+   "text": "Sixty detectives search the museum. They even question Pablo Picasso."
+  },
+  {
+   "id": "f10",
+   "voice": "narr",
+   "text": "When the Louvre reopens, thousands come to stare at an empty wall. Franz Kafka is one of them."
+  },
+  {
+   "id": "f11",
+   "voice": "narr",
+   "text": "The police question Peruggia too. They believe him."
+  },
+  {
+   "id": "f12",
+   "voice": "narr",
+   "text": "For more than two years, the painting sits in a trunk in his Paris room."
+  },
+  {
+   "id": "f13",
+   "voice": "narr",
+   "text": "Then, in December 1913, he takes it by train to Florence, to an art dealer."
+  },
+  {
+   "id": "f14",
+   "voice": "narr",
+   "text": "The dealer calls the director of the Uffizi. The painting is real. Peruggia is arrested."
+  },
+  {
+   "id": "f15",
+   "voice": "narr",
+   "text": "He said he was bringing it home to Italy."
+  },
+  {
+   "id": "f16",
+   "voice": "narr",
+   "text": "But the theft did something bigger. It made the Mona Lisa one of the most famous paintings in the world."
+  }
+ ]
+}

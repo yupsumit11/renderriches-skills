@@ -1,0 +1,14 @@
+{
+ "narr": "en-US-BrianMultilingualNeural",
+ "old": "en-US-ChristopherNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "voice_opts": { "old": { "rate": "-4%", "pitch": "-10Hz" } },
+ "lead": 0.35,
+ "gaps": { "l02": 0.5 },
+ "lines": [
+  { "id": "l01", "voice": "narr", "text": "In this town, the clock tower decides when everyone goes home." },
+  { "id": "l02", "voice": "narr", "text": "Every night, I walk Biscuit before it strikes twelve." },
+  { "id": "l03", "voice": "narr", "text": "Tonight, it struck thirteen." }
+ ]
+}
